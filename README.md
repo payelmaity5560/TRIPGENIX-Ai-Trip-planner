@@ -1,12 +1,12 @@
-# TRIPGENIX-Ai-Trip--planner-
-TRIPGENIX is an AI-powered travel planner built with Python and Streamlit that generates personalized itineraries using Hugging Face LLMs, with real-time weather, geolocation, and travel assistance.
 🧭 TRIPGENIX – AI-Powered Travel Planning Assistant
 
-TRIPGENIX is an AI-based Travel Planning Assistant that helps users plan trips by generating personalized itineraries based on source, destination, travel dates, budget, distance, weather, and transport options. The application is built using Streamlit and Hugging Face large language models.
+TRIPGENIX is an AI-based Travel Planning Assistant that helps users plan trips by generating personalized itineraries based on source, destination, travel dates, budget, distance, weather, and transport options.
+The application is built using Streamlit and Hugging Face large language models.
 
 📌 Project Overview
 
-TRIPGENIX simplifies travel planning by combining AI, real-time APIs, and smart logic. In this project:
+TRIPGENIX simplifies travel planning by combining AI, real-time APIs, and smart logic.
+In this project:
 
 Users enter trip details using a sidebar interface
 
@@ -54,7 +54,8 @@ Providing safety tips and food recommendations
 
 🧹 Reset & clear functionality
 
-📂 APIs & Libraries Used External APIs
+📂 APIs & Libraries Used
+External APIs
 
 Hugging Face Inference API – AI responses
 
@@ -154,7 +155,10 @@ Blocks non-travel topics
 
 Provides local food, safety, and stay suggestions
 
-📁 Project Structure ├── app.py ├── README.md └── requirements.txt
+📁 Project Structure
+├── app.py
+├── README.md
+└── requirements.txt
 
 🚀 Future Improvements
 
@@ -172,5 +176,5 @@ Add user authentication
 
 👨‍💻 Author
 
-  Payel Maity
+Ravi Kr.
 Machine Learning, NLP & AI Enthusiast
