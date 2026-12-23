@@ -176,5 +176,5 @@ Add user authentication
 
 👨‍💻 Author
 
-Ravi Kr.
+Payel Maity
 Machine Learning, NLP & AI Enthusiast
